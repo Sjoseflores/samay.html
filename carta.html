@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMAY - Carta</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-dark sticky-top" style="background-color: #6b7d4f;">
+        <div class="container-fluid px-3">
+            <a href="index.html"><img src="imagenes/samay.png" class="logo" alt="Poke Bowl"></a>
+            <div class="d-flex gap-3">
+                <button class="btn btn-link text-white p-0" onclick="window.location.href='carrito.html'">
+                    <i class="bi bi-cart3 fs-4"></i>
+                </button>
+                <button class="btn btn-link text-white p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Lateral Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuOffcanvas">
+        <div class="offcanvas-header" style="background-color: #6b7d4f; color: white;">
+            <h5 class="offcanvas-title">Menú</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <a href="index.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-house me-2"></i> Inicio
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carta.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-book me-2"></i> Carta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="recetas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-egg-fried me-2"></i> Recetas
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="videos.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-play-circle me-2"></i> Videos
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carrito.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-cart3 me-2"></i> Carrito
+                    </a>
+                </li>
+                </li>
+                  <li class="list-group-item">
+                    <a href="usuario.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-person me-2"></i> Mi Cuenta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="preguntas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-question-circle me-2"></i> Preguntas Frecuentes
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Categorías -->
+    <div class="bg-white py-3 shadow-sm">
+        <div class="container">
+            <div class="row text-center g-3">
+                <div class="col-4">
+                    <div class="categoria-item">
+                        <div class="categoria-icon">🥗</div>
+                        <div class="categoria-text">Poke Bowls</div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="categoria-item">
+                        <div class="categoria-icon">🥙</div>
+                        <div class="categoria-text">Ensaladas</div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="categoria-item">
+                        <div class="categoria-icon">🍗</div>
+                        <div class="categoria-text">De la Casa</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="container my-4">
+        <!-- POKE BOWLS -->
+        <h2 class="section-title">POKE BOWLS</h2>
+        <div class="row g-3">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke Bowl de Pollo"
+                     data-precio="42.00"
+                     data-imagen="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=400&fit=crop"
+                     data-ingredientes="Para el BOWL DE CARNE DE SOYA,Pesto grillado,Base arroz o quinoa,Palta,Camote al vapor,Zanahoria rallada,Cebolla en tiras,Semillas de Sésamo,Soya"
+                     data-instrucciones="Poke con Carne de Soya - Es un producto vegano y fácil, mejora digestión y saciedad, sin sufrimiento animal."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke Bowl de Pollo</h6>
+                        <p class="producto-info mb-1"><small>🕐 35 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); Ver detalles >>(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke Bowl de Carne de Soya"
+                     data-precio="45.00"
+                     data-imagen="imagenes/poke de carne de soya.jpeg"
+                     data-ingredientes="Carne de soya,Huevo cocido,Pepino,Tomate,Quinua,Zanahori, Arvejas,Semillas Sésamo,Soya"
+                     data-instrucciones="Poke con Carne de Soya  Rica en proteína vegetal y fibra, mejora digestión y saciedad; las isoflavonas apoyan corazón y huesos."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/poke de carne de soya.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke Bowl de Carne de Soya</h6>
+                        <p class="producto-info mb-1"><small>🕐 35 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); Ver detalles >>(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke Ensalada"
+                     data-precio="38.00"
+                     data-imagen="imagenes/poke-ensalada.png"
+                     data-ingredientes="Base de hoja verde (lechuga espinaca rúcula),Pepino,Tomate cherry,Palta,Maíz,Queso,Zanahoria,Limón,Huevo duro"
+                     data-instrucciones="Poke Ensalada. Base de hojas verdes, bajo en calorías y carbohidratos, con vitaminas, antioxidantes y fibra; limón aporta vitamina C."
+                     data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/poke-ensalada.png" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke Saludable</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke de Salmón"
+                     data-precio="48.00"
+                     data-imagen="imagenes/pokesalmon.jpeg"
+                     data-ingredientes="Poke Salmón Ahumado,Salmón ahumado,Arroz de sushi,Pepino,Palta,Arvejas,Cebolla morada,Sésamo"
+                     data-instrucciones="Poke Salmón Ahumado  Fuente de Omega-3, proteína para músculos y vitaminas B que apoyan metabolismo y sistema nervioso."
+                     data-tiempo="30 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/pokesalmon.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke de Salmón</h6>
+                        <p class="producto-info mb-1"><small>🕐 30 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); Ver detalles >>(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Beef Poke"
+                     data-precio="45.00"
+                     data-imagen="/imagenes/ensalada poke.jpeg"
+                     data-ingredientes=" Beef Poke (Poke con Carne),Carne de res salteada,Base de Arroz,Pepino,Tomate cherry,Palta,Cebolla caramelizada,Salsa soya con miel"
+
+
+                     data-instrucciones="Beef Poke (Carne)  Carne salteada con verduras y arroz, rica en proteína, hierro y zinc; nutritiva, saciante y excelente para energía."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ensalada poke.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Beef Poke</h6>
+                        <p class="producto-info mb-1"><small>🕐 35 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke Vegetariano"
+                     data-precio="35.00"
+                     data-imagen="imagenes/POKE VEGETARIANO.jpeg"
+                     data-ingredientes="Poke Vegetariano,Arroz integral,Tofu grillado,Pepino,Mango o Piña,Palta,Repollo morado,Sésamo,Soya,Jengibre"
+                     data-instrucciones="Poke Vegetariano  Combinación de tofu, verduras y frutas, aporta fibra, proteínas completas y antioxidantes para la salud digestiva y saciedad."
+                     data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/POKE VEGETARIANO.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke Vegetariano</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENSALADAS -->
+        <h2 class="section-title">ENSALADAS</h2>
+        <div class="row g-3">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada Marroqui"
+                     data-precio="32.00"
+                     data-imagen="imagenes/ENSALADA MARROQUI.jpeg"
+                     data-ingredientes="Pimiento rojo1,Pimiento verde1,Cebolla morada1,Guindilla1,Apio grande1,Perejil fresco un manojo,Menta fresca un puñado de hojas,Aceite de oliva virgen extra30 ml,Zumo de lima o limón,Pimienta negra molida,Sal"
+                     data-instrucciones="Lavar bien y secar todos los vegetales. Picar bien los pimientos desechando las semillas. Picar también fino la cebolla roja y el apio, pelando los filamentos si hiciera falta. Abrir la guindilla, retirar las semillas y picar muy fino.
+                     Mezclar todos los vegetales en un cuenco amplio. Picar bien el perejil y la menta y añadirlos a la mezcla. Salpimentar al gusto y aliñar con aceite de oliva y zumo de lima o limón recién exprimido."
+                     data-tiempo="15 min"
+                     data-personas="1 persona">
+                    <img src="imagenes/ENSALADA MARROQUI.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada Marroqui</h6>
+                        <p class="producto-info mb-1"><small>🕐 15 min • 👥 1 persona</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada Griega"
+                     data-precio="28.00"
+                     data-imagen="imagenes/ENSALADA GRIEG.jpeg"
+                     data-ingredientes="Tomate1,Pepino1,Cebolla roja1,Aceitunas kalamata (u olivas de Aragón),Queso feta150 g,Aceite de oliva virgen extra,Sal,Orégano seco"
+                     data-instrucciones="La diferencia entre una buena ensalada griega y una mala se basa en dos puntos. Uno: la frescura y calidad de los ingredientes. Dos: la habilidad al corte del cocinero."
+                     data-tiempo="15 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ENSALADA GRIEG.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada Griega</h6>
+                        <p class="producto-info mb-1"><small>🕐 15 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada de Pepino"
+                     data-precio="26.00"
+                     data-imagen="imagenes/ENSALADA DE PEPEINO.jpeg"
+                     data-ingredientes="Pepino1,Limón1,Mayonesa30 ml,Queso fresco batido desnatado o yogur natural100 ml,Dientes de ajo sin el germen0.5,Vinagre de manzana o de arroz5 ml,Aceite de oliva virgen extra5 ml,Eneldo fresco o seco,Perejil fresco o cilantro,Alcaparras al gusto,Pimienta negra molida,Sal"
+                     data-instrucciones="Para esta ensalada solo hay que acordarse de empezar una media hora antes para dejar el pepino escurriendo el agua que suelta. Lavar y secar bien, cortar las puntas y cortar en rodajas muy finas, de apenas unos milímetros de grosor. Recomiendo usar una mandolina o un buen cuchillo con calma."
+                     data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ENSALADA DE PEPEINO.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada de Pepino</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada de patata a la francesa"
+                     data-precio="30.00"
+                     data-imagen="imagenes/patata francesa.png"
+                     data-ingredientes="Patata pequeña nueva1 kg,Aceite de oliva virgen extra40 ml,Vinagre de Jerez30 ml,Mostaza de Dijon10 ml,Mostaza a la antigua10 ml,Cebolla morada1,Hierbas frescas al gusto (un buen manojo),Pimienta negra molida,Sal,Ralladura de limón (opcional)"
+                     data-instrucciones="Lavar y escurrir las patatas. Poner en una cazuela grande cubiertas con abundante agua salada, llevar a ebullición y cocer a potencia media hasta que se puedan atravesar con un palillo; unos 15-25 minutos, según el tamaño. Escurrir y dejar enfriar un poco hasta que no quemen."
+                     data-tiempo="20 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/patata francesa.png" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada de patata a la francesa</h6>
+                        <p class="producto-info mb-1"><small>🕐 20 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada Fatuch"
+                     data-precio="34.00"
+                     data-imagen="imagenes/ENSALADA FATUCH.jpeg"
+                     data-ingredientes="Col lombarda,Tomate1,Pepino pequeño1,Cebolla tierna0.5,Pan frito,Perejil fresco,Aceite de oliva virgen extra,Limón,Sal,Pimienta negra molida,Menta fresca o hierbabuena (opcional)"
+                     data-instrucciones="El único misterio de preparar la ensalada fatuch es picar bien todos los ingredientes. No tienen que estar triturados, sino cortados en dados los más pequeños posibles (a mi la col me ha quedado un poco grande), así que afilad bien los cuchillos."
+                     data-tiempo="20 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ENSALADA FATUCH.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada Fatuch</h6>
+                        <p class="producto-info mb-1"><small>🕐 20 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada César"
+                     data-precio="32.00"
+                     data-imagen="imagenes/ENSALADA CESAR.jpeg"
+                     data-ingredientes="Lechuga tipo romana (Hojas)8,Queso Parmesano al gusto,Vinagre de manzana 1 cucharada sopera,Salsa Perrins 1 cucharada sopera,Aceite de oliva virgen extra60 ml,Zumo de limón 1 cucharada sopera,Picatostes (pan en tacos frito o asado en el horno) al gusto,Yema de huevo1,Diente de ajo1"
+                     data-instrucciones="La receta de la ensalada César auténtica es perfecta como guarnición, en especial para (desengrasar) si estamos comiendo un asado de carne como nuestro cochinillo al horno o una buena receta de pollo asado.
+                     data-tiempo="15 min"
+                     data-personas="1 persona">
+                    <img src="imagenes/ENSALADA CESAR.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada César</h6>
+                        <p class="producto-info mb-1"><small>🕐 15 min • 👥 1 persona</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DE LA CASA -->
+        <h2 class="section-title">DE LA CASA</h2>
+        <div class="row g-3">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Pollo al Horno"
+                     data-precio="52.00"
+                     data-imagen="imagenes/POLLO AL HORNO.jpeg"
+                     data-ingredientes="El pollo al horno es una opción irresistible para quienes buscan una comida casera, sabrosa y saludable. Su sabor dorado y jugoso, combinado con especias naturales y guarniciones frescas, lo convierte en el plato perfecto para disfrutar en familia o con amigos. Ideal para almuerzos o cenas, nuestro pollo al horno está preparado con ingredientes de calidad y el toque especial que lo hace único. ¡Probalo y descubrí por qué todos vuelven por más! 🍗🔥"
+
+                    
+                     data-tiempo="45 min"
+                     data-personas="3 personas">
+                    <img src="imagenes/POLLO AL HORNO.jpeg" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Pollo al Horno</h6>
+                        <p class="producto-info mb-1"><small>🕐 45 min • 👥 3 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Carne Asada"
+                     data-precio="58.00"
+                     data-imagen="imagenes/CARNE ASADA.jpg" 
+                     data-ingredientes="La carne asada es una experiencia de sabor que nunca falla. Cocinada a la perfección, con un toque de fuego y especias que realzan su aroma y jugosidad, es el plato ideal para quienes disfrutan de una buena comida con carácter. Acompañada de guarniciones frescas y ese gusto casero inconfundible, ¡nuestra carne asada te va a hacer querer repetir! 🥩🔥"
+
+                     data-tiempo="40 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/CARNE ASADA.jpg" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Carne Asada</h6>
+                        <p class="producto-info mb-1"><small>🕐 40 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Cabañitas de Pescado"
+                     data-precio="62.00"
+                     data-imagen="imagenes/CABANITAS DE PESCADO.jpeg"
+                     data-ingredientes="Las cabañitas de pescado son una opción deliciosa y ligera, perfectas para quienes buscan sabor sin perder frescura. Preparadas con filetes de pescado suaves y dorados, se combinan con especias naturales y un toque casero que las hace irresistibles. Ideales para el almuerzo o la cena, ¡nuestras cabañitas de pescado te harán disfrutar de cada bocado! 🐟✨"
+                     data-tiempo="30 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/CABANITAS DE PESCADO.jpeg" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Cabañitas de Pescado</h6>
+                        <p class="producto-info mb-1"><small>🕐 30 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Pipocas De Pollo"
+                     data-precio="38.00"
+                     data-imagen="imagenes/PIPOCAS.jpg"
+                     data-ingredientes="Las pipocas de pollo son el snack perfecto para cualquier momento. Crujientes por fuera, tiernas por dentro y llenas de sabor, están hechas con trozos de pollo de primera calidad y un rebozado dorado irresistible. Ideales para compartir, acompañar con salsas o disfrutar solas. ¡Probá nuestras pipocas de pollo y no vas a poder parar! 🍗🔥"
+            
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/PIPOCAS.jpg" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Pipocas De Pollo</h6>
+                        <p class="producto-info mb-1"><small>🕐 35 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Piernes y Alitas de Pollo"
+                     data-precio="42.00"
+                     data-imagen="imagenes/alitas.png"
+                     data-ingredientes="Nuestras piernas y alitas de pollo son una explosión de sabor en cada bocado. Doradas, jugosas y sazonadas con el toque justo de especias, son perfectas para disfrutar en cualquier momento del día. Ya sea al horno o fritas, su textura crujiente y su aroma irresistible te van a encantar. ¡Pedilas y disfrutá el sabor casero que todos aman! 🍗🔥"
+                     
+
+                     data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/Salchipapas.png" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Salchipapa</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Piernes y Alitas de Pollo"
+                     data-precio="42.00"
+                     data-imagen="imagenes/alitas.png"
+                     data-ingredientes="Nuestras piernas y alitas de pollo son una explosión de sabor en cada bocado. Doradas, jugosas y sazonadas con el toque justo de especias, son perfectas para disfrutar en cualquier momento del día. Ya sea al horno o fritas, su textura crujiente y su aroma irresistible te van a encantar. ¡Pedilas y disfrutá el sabor casero que todos aman! 🍗🔥"
+                     
+
+                     data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/alitas.png" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Piernes y Alitas de Pollo</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">VER DETALLES >></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Producto -->
+    <div class="modal fade" id="productoModal" tabindex="-1" aria-labelledby="productoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header" style="border-bottom: none;">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <img id="modalImagen" src="" alt="Producto" class="img-fluid">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalNombre" class="fw-bold mb-3"></h3>
+                            <h4 id="modalPrecio" class="fw-bold mb-3"></h4>
+                            
+                            <!-- Sistema de calificación -->
+                            <div class="rating mb-3">
+                                <i class="bi bi-star rating-star" data-rating="1"></i>
+                                <i class="bi bi-star rating-star" data-rating="2"></i>
+                                <i class="bi bi-star rating-star" data-rating="3"></i>
+                                <i class="bi bi-star rating-star" data-rating="4"></i>
+                                <i class="bi bi-star rating-star" data-rating="5"></i>
+                            </div>
+                            
+                            <button class="btn w-100 mb-3" style="background-color: #d9534f; color: white; font-weight: 600;" onclick="agregarAlCarritoDesdeModal()">
+                                AGREGAR AL CARRITO
+                            </button>
+                            
+                            <!-- Tabs de información -->
+                            <ul class="nav nav-tabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="ingredientes-tab" data-bs-toggle="tab" data-bs-target="#ingredientes" type="button">
+                                        Ingredientes
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="instrucciones-tab" data-bs-toggle="tab" data-bs-target="#instrucciones" type="button">
+                                        Preparación
+                                    </button>
+                                </li>
+                            </ul>
+                            <div class="tab-content p-3">
+                                <div class="tab-pane fade show active" id="ingredientes" role="tabpanel">
+                                    <ul id="modalIngredientes" class="list-unstyled">
+                                    </ul>
+                                </div>
+                                <div class="tab-pane fade" id="instrucciones" role="tabpanel">
+                                    <ol id="modalInstrucciones">
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-white py-5 mt-5" style="background-color: #6b7d4f;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">ENLACE DE AYUDA</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="preguntas.html" class="text-white text-decoration-none">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Registrarse</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">reseñas</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-center mb-3">
+                    <h2 class="fw-bold">
+                        <a href="index.html"><img src="imagenes/samayf.png" class="logo" alt="Poke Bowl"></a>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">CONTÁCTANOS</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-whatsapp me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">WhatsApp</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-facebook me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">/samayoficial</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-instagram me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">@samay.bo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

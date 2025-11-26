@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMAY - Reseñas</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-dark sticky-top" style="background-color: #6b7d4f;">
+        <div class="container-fluid px-3">
+            <a href="index.html"><img src="imagenes/samay.png" class="logo" alt="Poke Bowl"></a>
+            <div class="d-flex gap-3">
+                <button class="btn btn-link text-white p-0" onclick="window.location.href='carrito.html'">
+                    <i class="bi bi-cart3 fs-4"></i>
+                </button>
+                <button class="btn btn-link text-white p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Lateral Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuOffcanvas">
+        <div class="offcanvas-header" style="background-color: #6b7d4f; color: white;">
+            <h5 class="offcanvas-title">Menú</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <a href="index.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-house me-2"></i> Inicio
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carta.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-book me-2"></i> Carta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="recetas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-egg-fried me-2"></i> Recetas
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="videos.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-play-circle me-2"></i> Videos
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carrito.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-cart3 me-2"></i> Carrito
+                    </a>
+                </li>
+                </li>
+                  <li class="list-group-item">
+                    <a href="usuario.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-person me-2"></i> Mi Cuenta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="preguntas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-question-circle me-2"></i> Preguntas Frecuentes
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Título Principal -->
+    <div class="container my-5">
+        <h1 class="text-center fw-bold mb-5">Reseñas</h1>
+
+        <!-- Grid de Reseñas -->
+        <div class="row g-4 mb-5">
+            <!-- Reseña 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Producto con buena reputación en mercado, de buena calidad en insumos y preparación en los platos.</p>
+                        <p class="small fw-bold mb-0">Juan Pérez</p>
+                        <p class="small text-muted">hace 2 días</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Excelente servicio y atención, la comida es muy saludable y deliciosa. Recomiendo especialmente los bowls.</p>
+                        <p class="small fw-bold mb-0">María García</p>
+                        <p class="small text-muted">Publicado el 15/11</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Me encanta la variedad del menú y lo fresco de los ingredientes. Siempre es mi primera opción para comida saludable.</p>
+                        <p class="small fw-bold mb-0">Luis Rodríguez</p>
+                        <p class="small text-muted">3 semanas</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Comida riquísima y opciones muy saludables. Las porciones son generosas y los precios justos.</p>
+                        <p class="small fw-bold mb-0">Sofía Martínez</p>
+                        <p class="small text-muted">hace 4 días</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">El personal es muy amable y siempre me ayudan a elegir la mejor opción según mis necesidades nutricionales.</p>
+                        <p class="small fw-bold mb-0">Pedro López</p>
+                        <p class="small text-muted">hace 1 semana</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Productos de calidad, presentación impecable. Me gusta que tienen opciones veganas y sin gluten.</p>
+                        <p class="small fw-bold mb-0">Ana Torres</p>
+                        <p class="small text-muted">hace 5 días</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 7 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Muy buena atención y rapidez en el servicio. Los bowls son deliciosos y bien balanceados nutricionalmente.</p>
+                        <p class="small fw-bold mb-0">Carlos Mendoza</p>
+                        <p class="small text-muted">hace 2 semanas</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 8 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">La quinua es de excelente calidad, se nota que es un producto premium. Volveré sin dudas.</p>
+                        <p class="small fw-bold mb-0">Laura Sánchez</p>
+                        <p class="small text-muted">hace 3 días</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 9 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Ambiente agradable y comida fresca. Perfecto para quienes buscan opciones saludables en Cochabamba.</p>
+                        <p class="small fw-bold mb-0">Roberto Morales</p>
+                        <p class="small text-muted">hace 1 semana</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 10 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Buenas porciones y sabor excelente. El poke de salmón es mi favorito. Lo recomiendo totalmente.</p>
+                        <p class="small fw-bold mb-0">Patricia Ramírez</p>
+                        <p class="small text-muted">Publicado el 10/11</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 11 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Todo está muy rico, los ingredientes son frescos y la presentación es muy bonita. 100% recomendado.</p>
+                        <p class="small fw-bold mb-0">Fernando Castro</p>
+                        <p class="small text-muted">hace 6 días</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseña 12 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h6 class="fw-bold mb-2">APRECIACIÓN</h6>
+                        <p class="small text-muted mb-3">Me encanta que tienen opciones para todos los gustos. La relación calidad-precio es muy buena.</p>
+                        <p class="small fw-bold mb-0">Mónica Herrera</p>
+                        <p class="small text-muted">hace 2 días</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Botón Dejar Reseña -->
+        <div class="text-center">
+            <button class="btn btn-lg px-5 fw-bold text-white" style="background-color: #6b7d4f; border: none;">
+                DEJA TU RESEÑA
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-white py-5 mt-5" style="background-color: #6b7d4f;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">ENLACE DE AYUDA</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="preguntas.html" class="text-white text-decoration-none">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Registrarse</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">reseñas</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-center mb-3">
+                    <a href="index.html"><img src="imagenes/samayf.png" class="logo" alt="Poke Bowl"></a>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">CONTÁCTANOS</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-whatsapp me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">WhatsApp</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-facebook me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">/samayoficial</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-instagram me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">@samay.bo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

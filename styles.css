@@ -1,0 +1,376 @@
+/* CSS Mínimo - Bootstrap hace la mayor parte del trabajo */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Carousel height */
+.carousel-inner img {
+    height: 400px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-inner img {
+        height: 250px;
+    }
+}
+
+/* Imagen Index */
+.img-fluid {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== CARDS CON TAMAÑO UNIFORME ===== */
+/* Para todas las cards de menú destacados y recetas */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%; /* Asegura que todas las cards tengan la misma altura */
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* Imágenes de las cards con altura fija */
+.card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Card body centrado y con altura mínima */
+.card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    min-height: 120px;
+    
+
+}
+
+/* Títulos de las cards con altura fija para uniformidad */
+.card .card-body h6 {
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .card .card-img-top {
+        height: 180px;
+    }
+    
+    .card .card-body {
+        min-height: 100px;
+    }
+    
+    .card .card-body h6 {
+        min-height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Menu items hover */
+.list-group-item a {
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+}
+
+.list-group-item a:hover {
+    color: #6b7d4f !important;
+    padding-left: 10px;
+}
+
+/* Botones hover */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Footer links hover */
+footer a:hover {
+    opacity: 0.8;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+/* ===== ESTILOS PARA CARTA.HTML ===== */
+
+/* Categorías */
+.categoria-item {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+.categoria-item:hover {
+    transform: translateY(-5px);
+}
+
+.categoria-icon {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.categoria-text {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Títulos de sección */
+.section-title {
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #6b7d4f;
+}
+
+/* Cards de productos */
+.producto-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.producto-card .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.producto-nombre {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    min-height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.producto-info {
+    font-size: 0.7rem;
+    color: #666;
+}
+
+.producto-precio {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #6b7d4f;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.btn-agregar {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.btn-agregar:hover {
+    background-color: #c9302c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .categoria-icon {
+        font-size: 2rem;
+    }
+    
+    .categoria-text {
+        font-size: 0.65rem;
+    }
+    
+    .producto-card .card-img-top {
+        height: 150px;
+    }
+    
+    .producto-nombre {
+        font-size: 0.75rem;
+        min-height: 40px;
+    }
+    
+    .producto-precio {
+        font-size: 0.9rem;
+    }
+    
+    .btn-agregar {
+        font-size: 0.65rem;
+        padding: 6px 10px;
+    }
+}
+
+/* ===== ESTILOS PARA MODAL DE PRODUCTO ===== */
+
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+#modalImagen {
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+#modalNombre {
+    font-size: 1.3rem;
+    color: #333;
+}
+
+#modalPrecio {
+    color: #d9534f;
+    font-size: 1.5rem;
+}
+
+/* Sistema de calificación con estrellas */
+.rating {
+    display: flex;
+    gap: 5px;
+}
+
+.rating-star {
+    font-size: 1.5rem;
+    color: #ddd;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.rating-star:hover,
+.rating-star.active {
+    color: #ffc107;
+}
+
+.rating-star:hover ~ .rating-star {
+    color: #ddd;
+}
+
+/* Tabs personalizados */
+.nav-tabs {
+    border-bottom: 2px solid #dee2e6;
+}
+
+.nav-tabs .nav-link {
+    color: #666;
+    border: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px 20px;
+}
+
+.nav-tabs .nav-link.active {
+    color: #6b7d4f;
+    background-color: transparent;
+    border-bottom: 3px solid #6b7d4f;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #6b7d4f;
+    border: none;
+}
+
+.tab-content {
+    background-color: #f8f9fa;
+    border-radius: 0 0 10px 10px;
+}
+
+#modalIngredientes li {
+    padding: 5px 0;
+    color: #333;
+}
+
+#modalIngredientes li:before {
+    content: "• ";
+    color: #6b7d4f;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+#modalInstrucciones {
+    padding-left: 20px;
+}
+
+#modalInstrucciones li {
+    padding: 8px 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cursor pointer para las cards */
+.producto-card {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .modal-dialog {
+        margin: 10px;
+    }
+    
+    #modalNombre {
+        font-size: 1.1rem;
+    }
+    
+    #modalPrecio {
+        font-size: 1.3rem;
+    }
+    
+    .rating-star {
+        font-size: 1.3rem;
+    }
+}
+.logo {
+    width: 120px;           
+    height: auto;          
+    object-fit: contain;   
+    margin-left: 20px;      
+}

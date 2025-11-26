@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMAY - Carta</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-dark sticky-top" style="background-color: #6b7d4f;">
+        <div class="container-fluid px-3">
+            <a href="index.html"><img src="imagenes/samay.png" class="logo" alt="Poke Bowl"></a>
+            <div class="d-flex gap-3">
+                <button class="btn btn-link text-white p-0" onclick="window.location.href='carrito.html'">
+                    <i class="bi bi-cart3 fs-4"></i>
+                </button>
+                <button class="btn btn-link text-white p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Lateral Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuOffcanvas">
+        <div class="offcanvas-header" style="background-color: #6b7d4f; color: white;">
+            <h5 class="offcanvas-title">Menú</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <a href="index.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-house me-2"></i> Inicio
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carta.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-book me-2"></i> Carta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="recetas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-egg-fried me-2"></i> Recetas
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="videos.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-play-circle me-2"></i> Videos
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carrito.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-cart3 me-2"></i> Carrito
+                    </a>
+                </li>
+                </li>
+                  <li class="list-group-item">
+                    <a href="usuario.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-person me-2"></i> Mi Cuenta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="preguntas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-question-circle me-2"></i> Preguntas Frecuentes
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Categorías -->
+    <div class="bg-white py-3 shadow-sm">
+        <div class="container ">
+            <div class="row text-center g-3 justify-content-center">
+                <div class="col-4 col-md-3">
+                    <div class="categoria-item">
+                        <div class="categoria-icon">🥣</div>
+                        <div class="categoria-text">Desayunos</div>
+                    </div>
+                </div>
+                <div class="col-4 col-md-3">
+                    <div class="categoria-item">
+                        <div class="categoria-icon">🫕</div>
+                        <div class="categoria-text">Almuerzos</div>
+                    </div>
+                </div>
+                <div class="col-4 col-md-3">
+                    <div class="categoria-item">
+                        <div class="categoria-icon">🍽️</div>
+                        <div class="categoria-text">Cenas</div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="container my-4">
+        <!-- POKE BOWLS -->
+        <h2 class="section-title">DESAYUNOS</h2>
+        <div class="row g-3">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Burritos"
+                     data-precio="42.00"
+                     data-imagen="imagenes/BURRITOS.jpeg"
+                     data-ingredientes="4 huevos,1/4 taza de leche sin grasa o del 1%,Sal-Pimienta y chile en polvo al gusto,Una cucharadita de aceite vegetal,4 tortillas de arina(de 10 pulgadas de diametro),1 taza de frijoles sin grasa,
+                     1/2 taza (2 onzas) de queso cheddar gratinado, 1 tomate picado"
+                     data-instrucciones="Lávese las manos con agua y jabon. Mezcle los huevos, leche y condimentos en un tazón. Caliente el aceite en un sartén sobre fuego medido (350 °F en una parrilla eléctrica). 
+                     Vierta los huevos en el sartén, revuelva y concine hasta que estén firmes. Caliente las tortillas en un comal o envuélvalos en aluminio y caliente el horno. Caliente los frijoles refritos en un sartén aparte.
+                     En cada, tortilla coloque 1/4 de los frijoles refritos, huevo, queso y tomate. Enrolle el burrito, corte la mitad y ¡Distrute!. Refrigere las sobras en las siguientes 2 horas "
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/BURRITOS.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Burritos</h6>
+                        <p class="producto-info mb-1"><small>🕐 30 min • 👥 5    personas</small></p>
+                        <p class="producto-precio">Bs. 42.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Barras de avena y frambuesas"
+                     data-precio="45.00"
+                     data-imagen="imagenes/BARRAS DE AVENA.jpeg"
+                     data-ingredientes="1/2 taza de harina para todo uso,1/4 de taza de azúcar morena empaquetada, 1 taza de avena de cocción rápida, 3 cucharadas de mantequilla o margarina,
+                     2 cucharadas de puré de manzana sin endulzar, 1 cucharada de jugo de naranja,1 cucharada de harina para todo uso, 1 cucharada de azúcar morena empaquetada, 1 1/2 cucharaditas de jugo de naranja,
+                     2 tazas de frambuesas (frescas o congeladas)"
+                     data-instrucciones="Lávese las manos con agua y con jabón. Precaliente el horno a 375 °F, engrase ligeramente un recipiente para hornear de 8x8 pulgadas. Masa y cubierta: Mezcle la harina y azúcar en un tazón, corte la mantequilla y agréguela a la mezcla hasta que quede desmoronada, 
+                     agregue la avena, reserve la mitad para la cubierta. Agregue el puré de manzana y el jugo de naranja en la mezcla restante, presione en el fondo del molde para hornear. Relleno: Combine el resto de la harina, azúcar, jugo y frambuesas, mezcle bien. Unte el relleno en la masa, espolvoree con la cubierta.
+                     Hornee por 40 a 45 minutos, enfríe y corte en 12 barras. Almacene en un recipiente hermético en el refrigerador."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    
+                    <img src="imagenes/BARRAS DE AVENA.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Barras de avena y frambuesas</h6>
+                        <p class="producto-info mb-1"><small>🕐 35 min • 👥 2 personas</small></p>
+                        <p class="producto-precio">Bs. 45.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+    <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+         data-nombre="Waffles panqueques de avena con pacanas"
+         data-precio="38.00"
+         data-imagen="imagenes/PNQUEUQES.jpeg"
+         data-ingredientes="1 taza de harina de trigo integral, 1/2 taza de avena de cocción rápida, 2 cucharaditas de polvo de hornear, 1 cucharadita de azúcar, 1/4 taza de pacanas sin sal, 2 huevos grandes separados (ver nota al final de la receta), 1 y 1/2 taza de leche descremada (sin grasa), 1 cucharada de aceite vegetal"
+         data-instrucciones="Precaliente la máquina para hacer waffles (waflera). Mezcle la harina, avena, polvo de hornear, azúcar y pacanas en un tazón grande. Mezcle las yemas de huevo, la leche y el aceite vegetal en un recipiente aparte y revuelva bien. Agregue la mezcla líquida a los ingredientes secos y mezcle, no los revuelva demasiado, la mezcla debe ser un poco grumosa. 
+         Bata las claras de huevo hasta que tengan una consistencia media, agregue suavemente las claras de huevo en la masa en forma envolvente (para los panqueques, vea la sugerencia a continuación). Vierta la mezcla en la waflera precalentada y cocine hasta que la luz de la waflera indique que está lista o hasta que el vapor deje de salir de la plancha (un waffle es perfecto cuando está crujiente y bien dorado en el exterior con un interior húmedo, ligero, aireado y esponjoso), (O también puede hacer panqueques).
+         Agregue fruta fresca y una ligera capa de azúcar en polvo a cada waffle, y sirva."
+         data-tiempo="25 min"
+         data-personas="2 personas">
+        <img src="imagenes/PNQUEUQES.jpeg" class="card-img-top" alt="Poke Bowl">
+        <div class="card-body text-center">
+            <h6 class="producto-nombre">Waffles panqueques de avena con pacanas</h6>
+            <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+            <p class="producto-precio">Bs. 38.00</p>
+            <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+        </div>
+    </div>
+</div>
+ <h2 class="section-title">ALMUERZOS</h2>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Pollo con palmitos"
+                     data-precio="48.00"
+                     data-imagen="imagenes/POLLO CON PALMITOS.jpeg"
+                     data-ingredientes="5 pierna de pollo,1 Tomate, A gusto locote, 2 dientes ajo, 1/2 cebolla,Palmitos la cantidad que quieras,A tu gusto perejil. Cebollitas en hoja y orégano "
+                     data-instrucciones="Fritar el pollo hasta dorar, luego agrega las verduras primero el ajo picado, luego cebolla, tomate y el resto, cocinar bien, luego agrega agua dependiendo hasta cubrir el pollo. 
+                     Tapar el bol y deja hervir 24 minutos, luego agrega el palmitos agregar nuevamente el agua para cocinar el palmito, cuando está dando un jugoso estofado apaga el fuego y servir "
+                     data-tiempo="30 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/POLLO CON PALMITOS.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Pollo con palmitos</h6>
+                        <p class="producto-info mb-1"><small>🕐 30 min • 👥 2 personas</small></p>
+                        <p class="producto-precio">Bs. 48.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Nuggets de pollo crujientes"
+                     data-precio="45.00"
+                     data-imagen="imagenes/NUGGUETS.jpeg"
+                     data-ingredientes="1 libra de pechuga de pollo sin hueso y sin piel. Cortar en cubitos de 1 pulgada, 1/2 taza de salsa de barbacoa, 3 tazas de hojuelas de cereal"
+                     data-instrucciones="Lávese las manos con agua y con jabón. Precaliente el horno a 375 °F. Mezcle el pollo y la salsa de barbacoa en un tazón grande.Vierta las hojuelas de cereal en una bolsa de plástico grande y rómpalas en partes pequeñas.
+                     Coloque las piezas de pollo en la bolsa, séllela y mezcle para que se cubran los pedazos de pollo. Cubra ligeramente una charola para hornear con aceite en espray, coloque las piezas de pollo en la charola para hornear.
+                     Horneé hasta que esté crujiente y dorado y el pollo ya no esté rosado por dentro. Alrededor de 20 a 25 minutos, refrigere las sobras en las siguientes 2 horas."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/NUGGUETS.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Nuggets de pollo crujientes</h6>
+                        <p class="producto-info mb-1"><small>🕐 35 min • 👥 2 personas</small></p>
+                        <p class="producto-precio">Bs. 45.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Pasteles de vegetales"
+                     data-precio="35.00"
+                     data-imagen="imagenes/PASTELES DE VEGETALES.jpeg"
+                     data-ingredientes="1/4 taza de queso parmesano rallado,1/3 taza de harina,1/2 cucharadita de polvo de hornear,1/4 cucharadita de hojas de eneldo (dill weed),1/4 cucharadita de sal y pimienta,
+                     4 huevos (o 1 taza de sustituto de huevo),2 cucharadas de cebollín picado,2 cucharaditas de jugo de limón,1 diente de ajo fresco picado o 1/4 de cucharadita de ajo en polvo,
+                     1 1/2 a 2 tazas de vegetales rallados, Calabacita sin pelar y bien escurrida, Papa, Zanahoria, Pimiento morrón, Apio, Camote o ñame"
+                     data-instrucciones="En un recipiente mediano, mezcle el queso, la harina, el polvo de hornear, el pimiento morrón y el eneldo. Mezcle los huevos, el cebollín, el jugo de limón y el ajo hasta que estén bien mezclados, añada a los vegetales rallados y revuelva.
+                     Caliente la sartén a fuego medio alto (350 °F en una sartén eléctrica), unte la sartén ligeramente con aceite líquido o en spray, para cada pastel, vierta 1/3 de taza de la mezcla en una sartén o un asador caliente, cocine por ambos lados hasta que se dore, sirva caliente.
+                     Refrigere las sobras dentro de las siguientes 2 horas.
+                    Notas:
+                    Adorne con crema agria descremada y tajadas de tomate,
+                    cocine antes los vegetales, más duros, como la zanahoria o la papa, si desea."
+                    data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/PASTELES DE VEGETALES.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Pasteles de vegetales</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <p class="producto-precio">Bs. 35.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENSALADAS -->
+        <h2 class="section-title">CENAS</h2>
+        <div class="row g-3">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Enchiladas de espinacas"
+                     data-precio="32.00"
+                     data-imagen=imagenes/ENCHILADA DE ESPINACAS.jpeg"
+                     data-ingredientes="1 paquete (10 onzas) de espinacas congeladas (descongeladas),1 lata (15 onzas) de frijoles negros. Escurridos y enjuagados, 1 1/2 taza de maíz (congelado y descongelado o enlatado y escurrido),
+                     3 cebollines cortados en rebanadas finas,1/3 taza de cilantro picado,2 tazas de queso mozzarella rallado,1 lata (28 onzas) de salsa para enchiladas (aproximadamente 3 tazas), 8 tortillas de harina integrales (7-8 de diámetro)"
+                     data-instrucciones="Precaliente el horno a 375 °F. Escurra todo el exceso de humedad de las espinacas descongeladas.En un tazón grande, mezcle las espinacas, los frijoles, el maíz, las cebollas verdes, el cilantro y 1 1/2 tazas de queso.
+                     Rocíe ligeramente una bandeja para hornear de 9x13 pulgadas y agregue una pequeña cantidad de salsa de enchilada para cubrir el fondo del recipiente. Rellene las tortillas con la mezcla de espinacas, enrolle la tortilla y colóquela con el borde hacia abajo en la bandeja para hornear.
+                     Vierta la salsa restante sobre las enchiladas y esparza 1/2 taza de queso restante encima. Cocine en el horno por 20 minutos, o hasta que las enchiladas estén completamente cocidas y observe burbujas en el queso, sirva caliente. Refrigere las sobras dentro de las siguientes 2 horas."
+                     data-tiempo="15 min"
+                     data-personas="1 persona">
+                    <img src="imagenes/ENCHILADA DE ESPINACAS.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Enchiladas de espinacas</h6>
+                        <p class="producto-info mb-1"><small>🕐 15 min • 👥 1 persona</small></p>
+                        <p class="producto-precio">Bs. 32.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Espagueti de sésamo"
+                     data-precio="28.00"
+                     data-imagen="imagenes/ESPAGUETI DE SESAMO.jpeg"
+                     data-ingredientes="8 onzas de espagueti de trigo integral,2 cucharadas de azúcar,3 cucharadas de salsa de soya, 2 cucharadas de vinagre de arroz, 1/4 de taza de aceite vegetal,3 dientes de ajo picado muy finamente o 3/4 de cucharadita de ajo en polvo,
+                     1 1/2 taza de brócoli fresco o congelado,1 1/2 taza de pechugas de pollo cocinado y cortado en cubitos,1 cucharada de semillas de sésamo"
+                     data-instrucciones="Cocine el espagueti según las direcciones del paquete, déjelos a un lado por el momento. Mientras se cocina la pasta, tueste las semillas de sésamo a fuego medio en una olla pequeña, revuelva las semillas constantemente y cocine hasta que tengan un color café claro. Mezcle el azúcar, la salsa de soya y el vinagre en un recipiente pequeño. Caliente el aceite en una sartén a fuego medio (300 °F si usa una sartén eléctrica),
+                     añada el ajo y el brócoli y cocine hasta que estén tiernos. Añada el pollo y cocínelo hasta que esté cocido. Añada la pasta escurrida y la mezcla de salsa de soya y mezcle todo junto, luego agregue las semillas de sésamo. Refrigere las sobras dentro de las siguientes 2 horas."
+                     data-tiempo="15 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ESPAGUETI DE SESAMO.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Espagueti de sésamo</h6>
+                        <p class="producto-info mb-1"><small>🕐 15 min • 👥 2 personas</small></p>
+                        <p class="producto-precio">Bs. 28.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Berenjena napolitana"
+                     data-precio="26.00"
+                     data-imagen="imagenes/“Milanesas de berenjena napolitanas.jpg"
+                     data-ingredientes="4 huevos,1/4 taza de leche sin grasa o del 1%,Sal, Pimienta y chile en polvo al gusto, 1 cucharadita de aceite vegetal,4 tortillas de harina (de 10 pulgadas de diámetro),1 taza de frijoles refritos sin grasa,
+                     1/2 taza (2 onzas) de queso cheddar gratinado,1 tomate picado"
+                     data-instrucciones="Lávese las manos con agua y con jabón. Mezcle los huevos, leche y condimentos en un tazón. Caliente el aceite en un sartén sobre fuego medio (350 °F en una parrilla eléctrica). Vierta los huevos en el sartén, revuelva y cocine hasta que estén firmes.
+                     Caliente las tortillas en un comal o envuélvalas en aluminio y caliente en el horno. Caliente los frijoles refritos en un sartén aparte. En cada tortilla, coloque 1/4 de los frijoles refritos, huevo, queso y tomate. Enrolle el burrito, corte a la mitad y ¡disfrute!. Refrigere las sobras en las siguientes 2 horas. "
+                     data-tiempo="25 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/“Milanesas de berenjena napolitanas.jpg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Berenjena napolitana</h6>
+                        <p class="producto-info mb-1"><small>🕐 25 min • 👥 2 personas</small></p>
+                        <p class="producto-precio">Bs. 26.00</p>
+                        <button class="btn btn-agregar btn-sm w-100" onclick="event.stopPropagation(); agregarAlCarrito(this)">AGREGAR AL CARRITO</button>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+
+       
+       
+           
+         
+           
+        
+        </div>
+    </div>
+
+    <!-- Modal de Producto -->
+    <div class="modal fade" id="productoModal" tabindex="-1" aria-labelledby="productoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header" style="border-bottom: none;">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <img id="modalImagen" src="" alt="Producto" class="img-fluid">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalNombre" class="fw-bold mb-3"></h3>
+                            <h4 id="modalPrecio" class="fw-bold mb-3"></h4>
+                            
+                            <!-- Sistema de calificación -->
+                            <div class="rating mb-3">
+                                <i class="bi bi-star rating-star" data-rating="1"></i>
+                                <i class="bi bi-star rating-star" data-rating="2"></i>
+                                <i class="bi bi-star rating-star" data-rating="3"></i>
+                                <i class="bi bi-star rating-star" data-rating="4"></i>
+                                <i class="bi bi-star rating-star" data-rating="5"></i>
+                            </div>
+                            
+                            <button class="btn w-100 mb-3" style="background-color: #d9534f; color: white; font-weight: 600;" onclick="agregarAlCarritoDesdeModal()">
+                                AGREGAR AL CARRITO
+                            </button>
+                            
+                            <!-- Tabs de información -->
+                            <ul class="nav nav-tabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="ingredientes-tab" data-bs-toggle="tab" data-bs-target="#ingredientes" type="button">
+                                        Ingredientes
+                                    
+                                    </button>
+                                    
+                                </li>
+                             
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="instrucciones-tab" data-bs-toggle="tab" data-bs-target="#instrucciones" type="button">
+                                        Preparación
+                                    </button>
+                                    
+                                </li>
+                                
+                            </ul>
+                           
+                            <div class="tab-content p-3">
+                                <div class="tab-pane fade show active" id="ingredientes" role="tabpanel">
+                                    <ul id="modalIngredientes" class="list-unstyled">
+                                    </ul>
+                                </div>
+                                <div class="tab-pane fade" id="instrucciones" role="tabpanel">
+                                    <ol id="modalInstrucciones">
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ <!-- Footer -->
+    <footer class="text-white py-5 mt-5" style="background-color: #6b7d4f;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">ENLACE DE AYUDA</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="preguntas.html" class="text-white text-decoration-none">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Registrarse</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">reseñas</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-center mb-3">
+                    <a href="index.html"><img src="imagenes/samayf.png" class="logo" alt="Poke Bowl"></a>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">CONTÁCTANOS</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-whatsapp me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">WhatsApp</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-facebook me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">/samayoficial</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-instagram me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">@samay.bo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

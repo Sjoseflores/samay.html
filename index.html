@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMAY - Inicio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-dark sticky-top" style="background-color: #6b7d4f;">
+        <div class="container-fluid px-3">
+            <a href="index.html"><img src="imagenes/samay.png" class="logo" alt="Poke Bowl"></a>
+            <div class="d-flex gap-3">
+                <button class="btn btn-link text-white p-0" onclick="window.location.href='carrito.html'">
+                    <i class="bi bi-cart3 fs-4"></i>
+                </button>
+                <button class="btn btn-link text-white p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Lateral Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuOffcanvas">
+        <div class="offcanvas-header" style="background-color: #6b7d4f; color: white;">
+            <h5 class="offcanvas-title">Menú</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <a href="index.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-house me-2"></i> Inicio
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carta.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-book me-2"></i> Carta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="recetas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-egg-fried me-2"></i> Recetas
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="videos.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-play-circle me-2"></i> Videos
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="carrito.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-cart3 me-2"></i> Carrito
+                    </a>
+                </li>
+                  <li class="list-group-item">
+                    <a href="usuario.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-person me-2"></i> Mi Cuenta
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="preguntas.html" class="text-decoration-none text-dark d-block py-2">
+                        <i class="bi bi-question-circle me-2"></i> Preguntas Frecuentes
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Carousel -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=400&fit=crop" class="d-block w-100" alt="Comida saludable">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=400&fit=crop" class="d-block w-100" alt="Bowl saludable">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=400&fit=crop" class="d-block w-100" alt="Frutas frescas">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="text-center text-white py-5" style="background: linear-gradient(135deg, #6b7d4f 0%, #4a5a37 100%);">
+        <h1 class="display-5 fw-bold">¿Antojado de algo rico y saludable?</h1>
+    </div>
+
+   <div>
+    <img src="imagenes/img.jpeg" class="img-fluid" alt="imagen">
+   </div>
+
+    <!-- Menú Destacados -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold mb-4">MENÚ DESTACADOS DEL MES</h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke Bowl de Pollo"
+                     data-precio="42.00"
+                     data-imagen="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=400&fit=crop"
+                     data-ingredientes="Para el BOWL DE CARNE DE SOYA,Pesto grillado,Base arroz o quinoa,Palta,Camote al vapor,Zanahoria rallada,Cebolla en tiras,Semillas de Sésamo,Soya"
+                     data-instrucciones="Poke con Carne de Soya - Es un producto vegano y fácil, mejora digestión y saciedad, sin sufrimiento animal."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke Bowl de Pollo</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Ensalada Griega"
+                     data-precio="28.00"
+                     data-imagen="imagenes/ENSALADA GRIEG.jpeg"
+                     data-ingredientes="Tomate1,Pepino1,Cebolla roja1,Aceitunas kalamata (u olivas de Aragón),Queso feta150 g,Aceite de oliva virgen extra,Sal,Orégano seco"
+                     data-instrucciones="La diferencia entre una buena ensalada griega y una mala se basa en dos puntos. Uno: la frescura y calidad de los ingredientes. Dos: la habilidad al corte del cocinero."
+                     data-tiempo="15 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ENSALADA GRIEG.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Ensalada Griega</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke de Salmón"
+                     data-precio="48.00"
+                     data-imagen="imagenes/pokesalmon.jpeg"
+                     data-ingredientes="Poke Salmón Ahumado,Salmón ahumado,Arroz de sushi,Pepino,Palta,Arvejas,Cebolla morada,Sésamo"
+                     data-instrucciones="Poke Salmón Ahumado  Fuente de Omega-3, proteína para músculos y vitaminas B que apoyan metabolismo y sistema nervioso."
+                     data-tiempo="30 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/pokesalmon.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke de Salmón</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Poke Bowl de Carne de Soya"
+                     data-precio="45.00"
+                     data-imagen="imagenes/poke de carne de soya.jpeg"
+                     data-ingredientes="Carne de soya,Huevo cocido,Pepino,Tomate,Quinua,Zanahori, Arvejas,Semillas Sésamo,Soya"
+                     data-instrucciones="Poke con Carne de Soya  Rica en proteína vegetal y fibra, mejora digestión y saciedad; las isoflavonas apoyan corazón y huesos."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/poke de carne de soya.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Poke Bowl de Carne de Soya</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Beef Poke"
+                     data-precio="45.00"
+                     data-imagen="imagenes/ensalada poke.jpeg"
+                     data-ingredientes=" Beef Poke (Poke con Carne),Carne de res salteada,Base de Arroz,Pepino,Tomate cherry,Palta,Cebolla caramelizada,Salsa soya con miel"
+
+
+                     data-instrucciones="Beef Poke (Carne)  Carne salteada con verduras y arroz, rica en proteína, hierro y zinc; nutritiva, saciante y excelente para energía."
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/beef poke.jpg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Beef Poke</h6>              
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Pollo al Horno"
+                     data-precio="52.00"
+                     data-imagen="imagenes/POLLO AL HORNO.jpeg"
+                     data-ingredientes="El pollo al horno es una opción irresistible para quienes buscan una comida casera, sabrosa y saludable. Su sabor dorado y jugoso, combinado con especias naturales y guarniciones frescas, lo convierte en el plato perfecto para disfrutar en familia o con amigos. Ideal para almuerzos o cenas, nuestro pollo al horno está preparado con ingredientes de calidad y el toque especial que lo hace único. ¡Probalo y descubrí por qué todos vuelven por más! 🍗🔥"
+
+                    
+                     data-tiempo="45 min"
+                     data-personas="3 personas">
+                    <img src="imagenes/POLLO AL HORNO.jpeg" class="card-img-top" alt="Plato">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Pollo al Horno</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Producto -->
+    <div class="modal fade" id="productoModal" tabindex="-1" aria-labelledby="productoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header" style="border-bottom: none;">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <img id="modalImagen" src="" alt="Producto" class="img-fluid">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalNombre" class="fw-bold mb-3"></h3>
+                            <h4 id="modalPrecio" class="fw-bold mb-3"></h4>
+                            
+                            <!-- Sistema de calificación -->
+                            <div class="rating mb-3">
+                                <i class="bi bi-star rating-star" data-rating="1"></i>
+                                <i class="bi bi-star rating-star" data-rating="2"></i>
+                                <i class="bi bi-star rating-star" data-rating="3"></i>
+                                <i class="bi bi-star rating-star" data-rating="4"></i>
+                                <i class="bi bi-star rating-star" data-rating="5"></i>
+                            </div>
+                            
+                            <button class="btn w-100 mb-3" style="background-color: #d9534f; color: white; font-weight: 600;" onclick="agregarAlCarritoDesdeModal()">
+                                AGREGAR AL CARRITO
+                            </button>
+                            
+                            <!-- Tabs de información -->
+                            <ul class="nav nav-tabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="ingredientes-tab" data-bs-toggle="tab" data-bs-target="#ingredientes" type="button">
+                                        Ingredientes
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="instrucciones-tab" data-bs-toggle="tab" data-bs-target="#instrucciones" type="button">
+                                        Preparación
+                                    </button>
+                                </li>
+                            </ul>
+                            <div class="tab-content p-3">
+                                <div class="tab-pane fade show active" id="ingredientes" role="tabpanel">
+                                    <ul id="modalIngredientes" class="list-unstyled">
+                                    </ul>
+                                </div>
+                                <div class="tab-pane fade" id="instrucciones" role="tabpanel">
+                                    <ol id="modalInstrucciones">
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recetas -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold mb-4">RECETAS</h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Burritos"
+                     data-precio="42.00"
+                     data-imagen="imagenes/BURRITOS.jpeg"
+                     data-ingredientes="4 huevos,1/4 taza de leche sin grasa o del 1%,Sal-Pimienta y chile en polvo al gusto,Una cucharadita de aceite vegetal,4 tortillas de arina(de 10 pulgadas de diametro),1 taza de frijoles sin grasa,
+                     1/2 taza (2 onzas) de queso cheddar gratinado, 1 tomate picado"
+                     data-instrucciones="Lávese las manos con agua y jabon. Mezcle los huevos, leche y condimentos en un tazón. Caliente el aceite en un sartén sobre fuego medido (350 °F en una parrilla eléctrica). 
+                     Vierta los huevos en el sartén, revuelva y concine hasta que estén firmes. Caliente las tortillas en un comal o envuélvalos en aluminio y caliente el horno. Caliente los frijoles refritos en un sartén aparte.
+                     En cada, tortilla coloque 1/4 de los frijoles refritos, huevo, queso y tomate. Enrolle el burrito, corte la mitad y ¡Distrute!. Refrigere las sobras en las siguientes 2 horas "
+                     data-tiempo="35 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/BURRITOS.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Burritos</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Pollo con palmitos"
+                     data-precio="48.00"
+                     data-imagen="imagenes/POLLO CON PALMITOS.jpeg"
+                     data-ingredientes="5 pierna de pollo,1 Tomate, A gusto locote, 2 dientes ajo, 1/2 cebolla,Palmitos la cantidad que quieras,A tu gusto perejil. Cebollitas en hoja y orégano "
+                     data-instrucciones="Fritar el pollo hasta dorar, luego agrega las verduras primero el ajo picado, luego cebolla, tomate y el resto, cocinar bien, luego agrega agua dependiendo hasta cubrir el pollo. 
+                     Tapar el bol y deja hervir 24 minutos, luego agrega el palmitos agregar nuevamente el agua para cocinar el palmito, cuando está dando un jugoso estofado apaga el fuego y servir "
+                     data-tiempo="30 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/POLLO CON PALMITOS.jpeg" class="card-img-top" alt="Poke Bowl">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Pollo con palmitos</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card producto-card" data-bs-toggle="modal" data-bs-target="#productoModal" 
+                     data-nombre="Espagueti de sésamo"
+                     data-precio="28.00"
+                     data-imagen="imagenes/ESPAGUETI DE SESAMO.jpeg"
+                     data-ingredientes="8 onzas de espagueti de trigo integral,2 cucharadas de azúcar,3 cucharadas de salsa de soya, 2 cucharadas de vinagre de arroz, 1/4 de taza de aceite vegetal,3 dientes de ajo picado muy finamente o 3/4 de cucharadita de ajo en polvo,
+                     1 1/2 taza de brócoli fresco o congelado,1 1/2 taza de pechugas de pollo cocinado y cortado en cubitos,1 cucharada de semillas de sésamo"
+                     data-instrucciones="Cocine el espagueti según las direcciones del paquete, déjelos a un lado por el momento. Mientras se cocina la pasta, tueste las semillas de sésamo a fuego medio en una olla pequeña, revuelva las semillas constantemente y cocine hasta que tengan un color café claro. Mezcle el azúcar, la salsa de soya y el vinagre en un recipiente pequeño. Caliente el aceite en una sartén a fuego medio (300 °F si usa una sartén eléctrica),
+                     añada el ajo y el brócoli y cocine hasta que estén tiernos. Añada el pollo y cocínelo hasta que esté cocido. Añada la pasta escurrida y la mezcla de salsa de soya y mezcle todo junto, luego agregue las semillas de sésamo. Refrigere las sobras dentro de las siguientes 2 horas."
+                     data-tiempo="15 min"
+                     data-personas="2 personas">
+                    <img src="imagenes/ESPAGUETI DE SESAMO.jpeg" class="card-img-top" alt="Ensalada">
+                    <div class="card-body text-center">
+                        <h6 class="producto-nombre">Espagueti de sésamo</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Videos Section -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold mb-4">VIDEOS</h2>
+        <div class="row align-items-center">
+            <div class="col-md-5">
+                <div class="pe-md-4">
+                    <h3 class="fw-bold mb-3">APRENDE CON RECETAS</h3>
+                    <p class="text-muted mb-4">En esta sección podrás encontrar videos cortos de recetas rápidas pero deliciosas para añadir a tu lista de Favoritos</p>
+                    <button class="btn btn-lg rounded-pill px-5" style="background-color: #28a745; color: white; border: none;" onclick="window.location.href='videos.html'">VER MÁS</button>
+                </div>
+            </div>
+            <div class="col-md-7 mt-4 mt-md-0">
+                <div class="row g-2">
+                    <div class="col-4">
+                        <div class="ratio ratio-1x1">
+                            <img src="imagenes/BURRITOS CON POLLO.jpeg" class="rounded-circle object-fit-cover" alt="Bowl 1">
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="ratio ratio-1x1">
+                            <img src="imagenes/ENSALDA DE HUEVO Y ATUN.jpeg" class="rounded-circle object-fit-cover" alt="Bowl 2">
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="ratio ratio-1x1">
+                            <img src="imagenes/HAMBURGUESA SALUDABLE.jpeg" class="rounded-circle object-fit-cover" alt="Bowl 3">
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="ratio ratio-1x1">
+                            <img src="imagenes/TACOS DE LECHUGA.jpeg" class="rounded-circle object-fit-cover" alt="Bowl 4">
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="ratio ratio-1x1">
+                            <img src="imagenes/HAMBURGUESA SALUDABLE - copia.jpeg" class="rounded-circle object-fit-cover" alt="Bowl 5">
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="ratio ratio-1x1">
+                            <img src="imagenes/ENSALDA CESAR.jpeg" class="rounded-circle object-fit-cover" alt="Bowl 6">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reseñas -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold mb-4">RESEÑAS</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Ana María</h6>
+                                <div class="text-warning">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-muted small mb-0">Excelente calidad de productos. Los granos andinos son frescos y deliciosos. Muy recomendable.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Carlos López</h6>
+                                <div class="text-warning">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-muted small mb-0">Me encanta el servicio y la variedad de opciones saludables. Perfecto para una alimentación balanceada.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                          
+                            <div>
+                                <h6 class="mb-0 fw-bold">María González</h6>
+                                <div class="text-warning">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-muted small mb-0">Los menús son deliciosos y nutritivos. La quinua es de primera calidad. Volveré sin dudarlo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <button class="btn btn-lg rounded-pill px-5"  style="background-color: #6b7d4f; color: white; border: none; "onclick="window.location.href='reseñas.html'">Ver más</button>
+        </div>
+    </div>
+    
+
+    <!-- Footer -->
+    <footer class="text-white py-5 mt-5" style="background-color: #6b7d4f;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">ENLACE DE AYUDA</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="preguntas.html" class="text-white text-decoration-none">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Registrarse</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">reseñas</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-center mb-3">
+                    <a href="index.html"><img src="imagenes/samayf.png" class="logo" alt="Poke Bowl"></a>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h4 class="fw-bold mb-3">CONTÁCTANOS</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-whatsapp me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">WhatsApp</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-facebook me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">/samayoficial</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-instagram me-2"></i>
+                            <a href="#" class="text-white text-decoration-none">@samay.bo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
